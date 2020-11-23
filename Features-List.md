@@ -19,7 +19,7 @@
 
 # 4. Create and Search restaurants 
 * user will be able to create a restaurant 
-   - name, location, category
+   - name, location, cuisine
 * user will be able to search for a restaurant 
 
 
