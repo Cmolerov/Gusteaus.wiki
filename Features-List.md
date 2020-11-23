@@ -5,7 +5,7 @@
 *   Users can sign up, sign in, log out
 *   User must assign a role when signing up (user or owner)
 *   Users can use a demo login to try the site
-*   Users can't use certain features without logging in (write reviews, book a reservation, leave reviews)
+*   Users can't use certain features without logging in (write reviews, book a reservation, mark as favorite)
 
 # 3. Restaurants 
 *    User will be able to leave a review 
