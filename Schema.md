@@ -19,6 +19,7 @@
 | location       | string      | not null   |
 | cuisine        | string      | not null   |
 | takeOut        | boolean     | not null   |
+| restaurantImage        | string     | not null   |
 
 ## Resveration
 | Column Name    | Data Type   | Details |
